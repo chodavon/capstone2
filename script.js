@@ -16,7 +16,7 @@
   });
 
   if (brand.name) {
-    document.title = brand.name + " — Penetration testing & training in Cambodia";
+    document.title = brand.name + " — Security awareness training & penetration testing in Cambodia";
   }
 
   var brandLinks = document.querySelectorAll(".brand");
@@ -320,6 +320,12 @@
       copy: "We will size the session to your team and agree one safe phishing campaign. No blaming anyone who clicks.",
       packageName: "Awareness Starter"
     },
+    awarenessProgramme: {
+      title: "Awareness Programme",
+      price: "$250–$550 USD / month",
+      copy: "We will agree a quarterly phishing plan and a short monthly lesson, then send a plain report after each round.",
+      packageName: "Awareness Programme"
+    },
     partner: {
       title: "Security Partner",
       price: "$450–$900 USD / month",
@@ -330,7 +336,10 @@
 
   function getRecommendation(concern, timing, team) {
     if (concern === "ongoing") return recommendations.partner;
-    if (concern === "people") return recommendations.awareness;
+    if (concern === "people") {
+      if (team === "large" || team === "xlarge") return recommendations.awarenessProgramme;
+      return recommendations.awareness;
+    }
     if (timing === "exploring") return recommendations.baseline;
     return recommendations.pentest;
   }
@@ -362,10 +371,6 @@
       finderTitle.textContent = recommendation.title;
       finderPrice.textContent = recommendation.price;
       finderCopy.textContent = recommendation.copy;
-
-      if (concern === "people" && (team === "large" || team === "xlarge")) {
-        finderCopy.textContent += " Because your team is larger than one workshop group, we will suggest a split session.";
-      }
 
       finderLink.setAttribute("data-package", recommendation.packageName);
       finderResult.hidden = false;
