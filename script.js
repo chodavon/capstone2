@@ -7,6 +7,18 @@
   var contact = config.contact || {};
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
 
+  function navLabel(isOpen) {
+    if (window.gtI18n && window.gtI18n.navToggle) return window.gtI18n.navToggle(isOpen);
+    return isOpen ? "Close" : "Menu";
+  }
+
+  function dyn(key, vars) {
+    if (window.gtI18n && window.gtI18n.dyn) return window.gtI18n.dyn(key, vars);
+    return key.replace(/\{(\w+)\}/g, function (match, name) {
+      return vars && vars[name] !== undefined ? String(vars[name]) : match;
+    });
+  }
+
   /* ---------------------------------------------------------
      Brand and contact details
   --------------------------------------------------------- */
@@ -95,7 +107,7 @@
     document.body.classList.remove("nav-open");
     document.documentElement.classList.remove("nav-open");
     setPageInert(false);
-    if (navToggleText) navToggleText.textContent = "Menu";
+    if (navToggleText) navToggleText.textContent = navLabel(false);
     if (returnFocus) navToggle.focus();
   }
 
@@ -106,7 +118,7 @@
       document.body.classList.toggle("nav-open", !isOpen);
       document.documentElement.classList.toggle("nav-open", !isOpen);
       setPageInert(!isOpen);
-      if (navToggleText) navToggleText.textContent = isOpen ? "Menu" : "Close";
+      if (navToggleText) navToggleText.textContent = navLabel(!isOpen);
     });
 
     nav.querySelectorAll("a").forEach(function (link) {
@@ -224,9 +236,10 @@
     if (flagCount) flagCount.textContent = String(openFlags.size);
 
     if (revealFlagsButton) {
-      revealFlagsButton.textContent = openFlags.size === flagButtons.length
-        ? "Hide all " + flagButtons.length
-        : "Reveal all " + flagButtons.length;
+      revealFlagsButton.textContent = dyn(
+        openFlags.size === flagButtons.length ? "Hide all {n}" : "Reveal all {n}",
+        { n: flagButtons.length }
+      );
     }
   }
 
@@ -253,7 +266,7 @@
     if (announce && flagStatus) {
       var label = button.children[1] ? button.children[1].textContent : "Red flag";
       var number = button.children[0] ? button.children[0].textContent : "";
-      flagStatus.textContent = (isOpen ? "Revealed" : "Hidden") + " red flag " + number + ": " + label;
+      flagStatus.textContent = dyn(isOpen ? "Revealed red flag {n}: " : "Hidden red flag {n}: ", { n: number }) + label;
     }
   }
 
@@ -273,8 +286,8 @@
       });
       if (flagStatus) {
         flagStatus.textContent = allOpen
-          ? "All red flags hidden."
-          : "All " + flagButtons.length + " red flags revealed.";
+          ? dyn("All red flags hidden.")
+          : dyn("All {n} red flags revealed.", { n: flagButtons.length });
       }
       syncFlagUI();
     });
@@ -285,10 +298,19 @@
       flagButtons.forEach(function (button) {
         setFlag(button.getAttribute("data-flag-button"), false, false);
       });
-      if (flagStatus) flagStatus.textContent = "Reset. All red flags hidden.";
+      if (flagStatus) flagStatus.textContent = dyn("Reset. All red flags hidden.");
       syncFlagUI();
     });
   }
+
+  /* Keep runtime-built flag text in the active language. */
+  document.addEventListener("languagechange", function () {
+    syncFlagUI();
+    if (flagStatus) flagStatus.textContent = "";
+    if (copyStatus) copyStatus.textContent = "";
+  });
+
+  syncFlagUI();
 
   /* ---------------------------------------------------------
      Package finder
@@ -375,6 +397,8 @@
       finderLink.setAttribute("data-package", recommendation.packageName);
       finderResult.hidden = false;
       finderResult.tabIndex = -1;
+
+      if (window.gtI18n) window.gtI18n.refresh();
 
       window.requestAnimationFrame(function () {
         scrollToElement(finderResult, finderResult);
@@ -472,7 +496,10 @@
     if (hasOption) {
       serviceSelect.value = packageName;
       if (messageField && !messageField.value) {
-        messageField.placeholder = "I would like to know more about " + packageName + ". For example: one public website, 15 staff, and a client audit in June.";
+        messageField.placeholder = dyn(
+          "I would like to know more about {pkg}. For example: one public website, 15 staff, and a client audit in June.",
+          { pkg: packageName }
+        );
       }
     }
   }
@@ -491,19 +518,19 @@
     var message = String(data.get("message") || "").trim();
 
     var lines = [
-      "Hello " + (brand.name || "Grand Testing Digital Solution") + ",",
+      dyn("Hello {brand},", { brand: brand.name || "Grand Testing Digital Solution" }),
       "",
-      "I would like to ask about: " + service,
-      "Name: " + name,
-      "Email or phone: " + reach
+      dyn("I would like to ask about: {service}", { service: service }),
+      dyn("Name: {name}", { name: name }),
+      dyn("Email or phone: {reach}", { reach: reach })
     ];
 
-    if (organisation) lines.push("Organisation: " + organisation);
+    if (organisation) lines.push(dyn("Organisation: {org}", { org: organisation }));
 
-    lines.push("", "What should we know?", message, "", "Sent from the website brief builder.");
+    lines.push("", dyn("What should we know?"), message, "", dyn("Sent from the website brief builder."));
 
     return {
-      subject: "Security enquiry: " + service + (organisation ? " — " + organisation : ""),
+      subject: dyn("Security enquiry: {service}", { service: service }) + (organisation ? " — " + organisation : ""),
       body: lines.join("\n")
     };
   }
@@ -572,7 +599,7 @@
       var text = briefText.value;
 
       function copied() {
-        if (copyStatus) copyStatus.textContent = "Copied. Paste it into your email or chat app.";
+        if (copyStatus) copyStatus.textContent = dyn("Copied. Paste it into your email or chat app.");
       }
 
       function fallbackCopy() {
@@ -582,7 +609,7 @@
           document.execCommand("copy");
           copied();
         } catch (error) {
-          if (copyStatus) copyStatus.textContent = "Could not copy automatically. Select the text and copy it.";
+          if (copyStatus) copyStatus.textContent = dyn("Could not copy automatically. Select the text and copy it.");
         }
       }
 

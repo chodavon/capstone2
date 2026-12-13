@@ -20,11 +20,11 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Archivo:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css?v=20261213-2">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Geist:wght@300;400;500;600&family=Archivo:wght@600;700;800;900&family=JetBrains+Mono:wght@400;500&family=Kantumruy+Pro:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=20261213-3">
   <script>document.documentElement.classList.remove('no-js'); document.documentElement.classList.add('js');</script>
 </head>
-<body>
+<body data-i18n-scope>
   <a class="skip-link" href="#main">Skip to content</a>
   <div class="scroll-progress" aria-hidden="true"><span></span></div>
 
@@ -78,7 +78,7 @@
         <span class="nav-toggle-text">Menu</span>
       </button>
 
-      <nav class="site-nav" id="site-nav" aria-label="Main navigation">
+      <nav class="site-nav" id="site-nav" aria-label="Main navigation" data-i18n-scope>
         <ul class="nav-list">
           <li><a href="#services">Services</a></li>
           <li><a href="#packages">Packages</a></li>
@@ -87,18 +87,22 @@
           <li><a href="#newsroom">Newsroom</a></li>
           <li><a href="#faq">FAQ</a></li>
         </ul>
+        <div class="lang-switch" role="group" aria-label="Language / ភាសា" data-i18n-skip>
+          <button type="button" class="lang-btn is-active" data-lang="en" aria-pressed="true">EN</button>
+          <button type="button" class="lang-btn" data-lang="km" aria-pressed="false" lang="km">ខ្មែរ</button>
+        </div>
         <a class="button button-small button-primary nav-cta" href="#contact">Start a conversation</a>
       </nav>
     </div>
   </header>
 
   <main id="main">
-    <section class="hero" id="top">
+    <section class="hero" id="top" data-i18n-scope>
       <div class="hero-grid-bg" aria-hidden="true"></div>
       <div class="shell hero-inner">
         <div class="hero-copy">
           <p class="eyebrow"><span class="eyebrow-dot" aria-hidden="true"></span> Security awareness training &amp; penetration testing · Cambodia</p>
-          <h1>Find the gaps <span class="marker">before</span> someone else does.</h1>
+          <h1 data-i18n-key="hero.title">Find the gaps <span class="marker">before</span> someone else does.</h1>
           <p class="hero-lede">Practical awareness training your team will remember, backed by hands-on testing of your website and network. We teach people to spot the scams, then check the systems they rely on — and hand you a short list of fixes, not a pile of jargon.</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#packages">See packages <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a>
@@ -143,7 +147,7 @@
       </div>
     </section>
 
-    <section class="trust-strip" aria-label="Our working standards">
+    <section class="trust-strip" aria-label="Our working standards" data-i18n-scope>
       <div class="shell trust-row">
         <span class="trust-label">How we work</span>
         <span>OWASP Top 10 coverage</span>
@@ -153,7 +157,7 @@
       </div>
     </section>
 
-    <section class="section section-light" id="services">
+    <section class="section section-light" id="services" data-i18n-scope>
       <div class="shell">
         <div class="section-head reveal">
           <div>
@@ -221,7 +225,7 @@
       </div>
     </section>
 
-    <section class="section section-dark" id="process">
+    <section class="section section-dark" id="process" data-i18n-scope>
       <div class="shell">
         <div class="process-grid">
           <div class="process-intro reveal">
@@ -288,7 +292,7 @@
       </div>
     </section>
 
-    <section class="section section-canvas" id="packages">
+    <section class="section section-canvas" id="packages" data-i18n-scope>
       <div class="shell">
         <div class="section-head reveal">
           <div>
@@ -424,7 +428,7 @@
       </div>
     </section>
 
-    <section class="section section-finder" id="finder">
+    <section class="section section-finder" id="finder" data-i18n-scope>
       <div class="shell">
         <div class="finder reveal">
           <div class="finder-copy">
@@ -513,7 +517,7 @@
       </div>
     </section>
 
-    <section class="section section-light" id="training">
+    <section class="section section-light" id="training" data-i18n-scope>
       <div class="shell">
         <div class="section-head reveal">
           <div>
@@ -595,7 +599,7 @@
       </div>
     </section>
 
-    <section class="section section-demo" id="phishing-demo">
+    <section class="section section-demo" id="phishing-demo" data-i18n-scope>
       <div class="shell">
         <div class="section-head reveal">
           <div>
@@ -713,7 +717,7 @@
       </div>
     </section>
 
-    <section class="section section-news" id="newsroom">
+    <section class="section section-news" id="newsroom" data-i18n-scope>
       <div class="shell">
         <div class="section-head reveal">
           <div>
@@ -801,7 +805,7 @@
           </div>
 
           <div class="news-reader reveal">
-            <article class="briefing" id="briefing-1" role="tabpanel" aria-labelledby="tab-1">
+            <article class="briefing" id="briefing-1" role="tabpanel" aria-labelledby="tab-1" data-i18n-key="news.1">
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 01</span>
@@ -846,7 +850,7 @@
               </footer>
             </article>
 
-            <article class="briefing" id="briefing-2" role="tabpanel" aria-labelledby="tab-2" hidden>
+            <article class="briefing" id="briefing-2" role="tabpanel" aria-labelledby="tab-2" data-i18n-key="news.2" hidden>
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 02</span>
@@ -892,7 +896,7 @@
               </footer>
             </article>
 
-            <article class="briefing" id="briefing-3" role="tabpanel" aria-labelledby="tab-3" hidden>
+            <article class="briefing" id="briefing-3" role="tabpanel" aria-labelledby="tab-3" data-i18n-key="news.3" hidden>
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 03</span>
@@ -937,7 +941,7 @@
               </footer>
             </article>
 
-            <article class="briefing" id="briefing-4" role="tabpanel" aria-labelledby="tab-4" hidden>
+            <article class="briefing" id="briefing-4" role="tabpanel" aria-labelledby="tab-4" data-i18n-key="news.4" hidden>
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 04</span>
@@ -981,7 +985,7 @@
               </footer>
             </article>
 
-            <article class="briefing" id="briefing-5" role="tabpanel" aria-labelledby="tab-5" hidden>
+            <article class="briefing" id="briefing-5" role="tabpanel" aria-labelledby="tab-5" data-i18n-key="news.5" hidden>
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 05</span>
@@ -1027,7 +1031,7 @@
               </footer>
             </article>
 
-            <article class="briefing" id="briefing-6" role="tabpanel" aria-labelledby="tab-6" hidden>
+            <article class="briefing" id="briefing-6" role="tabpanel" aria-labelledby="tab-6" data-i18n-key="news.6" hidden>
               <header class="briefing-head">
                 <div class="briefing-kicker">
                   <span class="briefing-stamp">Case 06</span>
@@ -1076,7 +1080,7 @@
       </div>
     </section>
 
-    <section class="section section-canvas" id="faq">
+    <section class="section section-canvas" id="faq" data-i18n-scope>
       <div class="shell faq-grid">
         <div class="faq-intro reveal">
           <p class="eyebrow">Questions</p>
@@ -1122,7 +1126,7 @@
       </div>
     </section>
 
-    <section class="section section-contact" id="contact">
+    <section class="section section-contact" id="contact" data-i18n-scope>
       <div class="shell contact-grid">
         <div class="contact-copy reveal">
           <p class="eyebrow eyebrow-light">Start here</p>
@@ -1178,16 +1182,16 @@
                 <label for="service">What do you need? <span aria-hidden="true">*</span></label>
                 <select id="service" name="service" required>
                   <option value="">Choose one</option>
-                  <option>Awareness Starter</option>
-                  <option>Awareness Programme</option>
-                  <option>Focused Penetration Test</option>
-                  <option>Baseline Check</option>
-                  <option>Complete Check</option>
-                  <option>Security Partner</option>
-                  <option>Phishing simulation</option>
-                  <option>Security policy or tabletop</option>
-                  <option>Retest or vulnerability scan</option>
-                  <option>Not sure yet</option>
+                  <option value="Awareness Starter">Awareness Starter</option>
+                  <option value="Awareness Programme">Awareness Programme</option>
+                  <option value="Focused Penetration Test">Focused Penetration Test</option>
+                  <option value="Baseline Check">Baseline Check</option>
+                  <option value="Complete Check">Complete Check</option>
+                  <option value="Security Partner">Security Partner</option>
+                  <option value="Phishing simulation">Phishing simulation</option>
+                  <option value="Security policy or tabletop">Security policy or tabletop</option>
+                  <option value="Retest or vulnerability scan">Retest or vulnerability scan</option>
+                  <option value="Not sure yet">Not sure yet</option>
                 </select>
               </div>
             </div>
@@ -1221,12 +1225,12 @@
     </section>
   </main>
 
-  <nav class="mobile-dock" aria-label="Quick actions">
+  <nav class="mobile-dock" aria-label="Quick actions" data-i18n-scope>
     <a class="mobile-dock-link" href="#packages">Packages</a>
     <a class="button button-primary mobile-dock-cta" href="#contact">Start a conversation</a>
   </nav>
 
-  <footer class="site-footer">
+  <footer class="site-footer" data-i18n-scope>
     <div class="shell">
       <div class="footer-top">
         <a class="brand brand-light" href="#top" aria-label="Grand Testing Digital Solution — back to top">
@@ -1279,6 +1283,7 @@
   </footer>
 
   <script src="config.js?v=20261123-1"></script>
-  <script src="script.js?v=20261213-1"></script>
+  <script src="script.js?v=20261213-5"></script>
+  <script src="i18n.js?v=20261213-6"></script>
 </body>
 </html>

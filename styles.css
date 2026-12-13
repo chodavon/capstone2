@@ -2899,3 +2899,74 @@ mark[data-flag].is-flagged {
     transform: none;
   }
 }
+
+/* ---------- Language switch ---------- */
+
+.lang-switch {
+  display: inline-flex;
+  gap: 2px;
+  width: fit-content;
+  padding: 3px;
+  border: 1px solid var(--line-2);
+  border-radius: 100px;
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.lang-btn {
+  min-height: 34px;
+  padding: 0 13px;
+  border: 0;
+  border-radius: 100px;
+  background: transparent;
+  color: var(--text-2);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.lang-btn[lang="km"] {
+  font-family: "Kantumruy Pro", "Noto Sans Khmer", sans-serif;
+  font-size: 0.82rem;
+  letter-spacing: 0;
+}
+
+.lang-btn:hover {
+  color: var(--text-0);
+}
+
+.lang-btn.is-active {
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 8px 20px -10px rgba(124, 58, 237, 0.95);
+}
+
+.lang-btn:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+/* ---------- Khmer typography ---------- */
+
+html[lang="km"] {
+  --font-display: "Kantumruy Pro", "Noto Sans Khmer", "Archivo", system-ui, sans-serif;
+  --font-serif: "Kantumruy Pro", "Noto Sans Khmer", "Instrument Serif", serif;
+  --font-body: "Kantumruy Pro", "Noto Sans Khmer", "Geist", system-ui, sans-serif;
+  --font-mono: "Kantumruy Pro", "Noto Sans Khmer", "JetBrains Mono", monospace;
+}
+
+html[lang="km"] body {
+  line-height: 1.75;
+}
+
+html[lang="km"] h1,
+html[lang="km"] h2,
+html[lang="km"] h3,
+html[lang="km"] h4,
+html[lang="km"] .package-price,
+html[lang="km"] .eyebrow,
+html[lang="km"] .mono {
+  letter-spacing: 0;
+}
