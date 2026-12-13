@@ -228,6 +228,43 @@
       "Tell us what you are protecting and we will build a small scope around it.":
         "ប្រាប់យើងពីអ្វីដែលអ្នកកំពុងការពារ ហើយយើងនឹងបង្កើតវិសាលភាពតូចមួយជុំវិញវា។",
       "Ask for a custom scope": "ស្នើសុំវិសាលភាពផ្ទាល់ខ្លួន",
+      "01 / Awareness": "០១ / ការយល់ដឹងសន្តិសុខ",
+      "02 / Security checks": "០២ / ការត្រួតពិនិត្យសន្តិសុខ",
+      "Start here. This is the core service — a workshop or a plan that keeps the habit going.":
+        "ចាប់ផ្តើមនៅទីនេះ។ នេះជាសេវាស្នូល — សិក្ខាសាលាមួយ ឬគម្រោងដែលធ្វើឱ្យទម្លាប់នេះបន្តទៅមុខ។",
+      "When systems need testing.": "នៅពេលប្រព័ន្ធត្រូវការការតេស្ត។",
+      "Add a penetration test, a baseline scan, or monthly cover.":
+        "បន្ថែមការតេស្តជ្រៀតចូល ការស្កេនមូលដ្ឋាន ឬការគាំទ្រប្រចាំខែ។",
+      "One-off workshop": "សិក្ខាសាលាមួយលើក",
+      "For teams of 10–50. $120–$180 for 10–25 staff; $180–$250 for 26–50.":
+        "សម្រាប់ក្រុម ១០–៥០ នាក់។ ១២០–១៨០ ដុល្លារ សម្រាប់ ១០–២៥ នាក់; ១៨០–២៥០ ដុល្លារ សម្រាប់ ២៦–៥០ នាក់។",
+      "Monthly plan": "គម្រោងប្រចាំខែ",
+      "Up to 10 users.": "រហូតដល់ ១០ អ្នកប្រើ។",
+      "Up to 30 users.": "រហូតដល់ ៣០ អ្នកប្រើ។",
+      "Up to 100 users.": "រហូតដល់ ១០០ អ្នកប្រើ។",
+      "For teams with no security programme yet.": "សម្រាប់ក្រុមដែលមិនទាន់មានកម្មវិធីសន្តិសុខ។",
+      "Video library": "បណ្ណាល័យវីដេអូ",
+      "Monthly quiz": "សំណួរតេស្តប្រចាំខែ",
+      "Monthly progress report": "របាយការណ៍វឌ្ឍនភាពប្រចាំខែ",
+      "Everything in Lite": "អ្វីៗទាំងអស់ក្នុង Lite",
+      "One online session every quarter": "វគ្គអនឡាញមួយ រាល់ត្រីមាស",
+      "Everything in Team": "អ្វីៗទាំងអស់ក្នុង Team",
+      "Phishing simulation every six months": "ការក្លែងធ្វើការឆបោក រាល់ប្រាំមួយខែ",
+      "One on-site or online refresher each year": "វគ្គរំលឹកនៅនឹងកន្លែង ឬតាមអនឡាញ មួយដងក្នុងមួយឆ្នាំ",
+      "Ask about Awareness Lite": "សួរអំពី Awareness Lite",
+      "Ask about Awareness Team": "សួរអំពី Awareness Team",
+      "Ask about Awareness Business": "សួរអំពី Awareness Business",
+      "Entry check": "ការត្រួតពិនិត្យចាប់ផ្តើម",
+      "One target": "គោលដៅមួយ",
+      "For one app, API, mobile app, or small network.":
+        "សម្រាប់កម្មវិធីមួយ API កម្មវិធីទូរស័ព្ទ ឬបណ្តាញតូចមួយ។",
+      "One web app review": "ការត្រួតពិនិត្យកម្មវិធីគេហទំព័រមួយ",
+      "Test + train": "តេស្ត + បណ្តុះបណ្តាល",
+      "Penetration test": "ការតេស្តជ្រៀតចូល",
+      "One-day workshop": "សិក្ខាសាលាមួយថ្ងៃ",
+      "Tabletop exercise": "ការសាកល្បងលើតុ",
+      "Ongoing": "បន្តបន្ទាប់",
+      "Policy support": "ការគាំទ្រគោលនយោបាយ",
 
       /* ---------- Finder ---------- */
       "Not sure where to start?": "មិនប្រាកដថាចាប់ផ្តើមពីណា?",
@@ -258,6 +295,12 @@
         "យើងនឹងព្រមព្រៀងផែនការឆបោកប្រចាំត្រីមាស និងមេរៀនខ្លីប្រចាំខែ បន្ទាប់មកផ្ញើរបាយការណ៍សាមញ្ញបន្ទាប់ពីជុំនីមួយៗ។",
       "We will review your current setup and propose a small monthly scope: scans, policy help, and a few hours of advice.":
         "យើងនឹងពិនិត្យការរៀបចំបច្ចុប្បន្នរបស់អ្នក ហើយស្នើវិសាលភាពប្រចាំខែតូចមួយ៖ ការស្កេន ជំនួយគោលនយោបាយ និងការផ្តល់យោបល់ពីរបីម៉ោង។",
+      "A monthly plan for up to 10 users: a short video library, a monthly quiz, and a plain progress report.":
+        "គម្រោងប្រចាំខែសម្រាប់អ្នកប្រើរហូតដល់ ១០ នាក់៖ បណ្ណាល័យវីដេអូខ្លី សំណួរតេស្តប្រចាំខែ និងរបាយការណ៍វឌ្ឍនភាពសាមញ្ញ។",
+      "Everything in Lite, plus one online session every quarter so the habit keeps going.":
+        "អ្វីៗទាំងអស់ក្នុង Lite បូករួមវគ្គអនឡាញមួយ រាល់ត្រីមាស ដើម្បីឱ្យទម្លាប់នេះបន្តទៅមុខ។",
+      "Everything in Team, plus a phishing simulation twice a year and an annual refresher.":
+        "អ្វីៗទាំងអស់ក្នុង Team បូករួមការក្លែងធ្វើការឆបោកពីរដងក្នុងមួយឆ្នាំ និងវគ្គរំលឹកប្រចាំឆ្នាំ។",
       "Talk about this package": "និយាយអំពីកញ្ចប់នេះ",
       "Change answers": "ផ្លាស់ប្តូរចម្លើយ",
 

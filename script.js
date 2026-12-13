@@ -326,7 +326,7 @@
   var recommendations = {
     baseline: {
       title: "Baseline Check",
-      price: "$590–$1,200 USD",
+      price: "$300–$500 USD",
       copy: "A short check will show where you stand before you commit to a full test. It is the smallest sensible first step.",
       packageName: "Baseline Check"
     },
@@ -338,19 +338,31 @@
     },
     awareness: {
       title: "Awareness Starter",
-      price: "$650–$1,400 USD",
+      price: "$120–$250 USD",
       copy: "We will size the session to your team and agree one safe phishing campaign. No blaming anyone who clicks.",
       packageName: "Awareness Starter"
     },
-    awarenessProgramme: {
-      title: "Awareness Programme",
-      price: "$250–$550 USD / month",
-      copy: "We will agree a quarterly phishing plan and a short monthly lesson, then send a plain report after each round.",
-      packageName: "Awareness Programme"
+    awarenessLite: {
+      title: "Awareness Lite",
+      price: "$25 USD / month",
+      copy: "A monthly plan for up to 10 users: a short video library, a monthly quiz, and a plain progress report.",
+      packageName: "Awareness Lite"
+    },
+    awarenessTeam: {
+      title: "Awareness Team",
+      price: "$60 USD / month",
+      copy: "Everything in Lite, plus one online session every quarter so the habit keeps going.",
+      packageName: "Awareness Team"
+    },
+    awarenessBusiness: {
+      title: "Awareness Business",
+      price: "$120 USD / month",
+      copy: "Everything in Team, plus a phishing simulation twice a year and an annual refresher.",
+      packageName: "Awareness Business"
     },
     partner: {
       title: "Security Partner",
-      price: "$450–$900 USD / month",
+      price: "$250–$500 USD / month",
       copy: "We will review your current setup and propose a small monthly scope: scans, policy help, and a few hours of advice.",
       packageName: "Security Partner"
     }
@@ -359,8 +371,9 @@
   function getRecommendation(concern, timing, team) {
     if (concern === "ongoing") return recommendations.partner;
     if (concern === "people") {
-      if (team === "large" || team === "xlarge") return recommendations.awarenessProgramme;
-      return recommendations.awareness;
+      if (team === "small") return recommendations.awarenessLite;
+      if (team === "medium") return recommendations.awareness;
+      return recommendations.awarenessBusiness;
     }
     if (timing === "exploring") return recommendations.baseline;
     return recommendations.pentest;

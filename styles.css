@@ -1274,6 +1274,38 @@ body.nav-open .site-nav {
   margin-top: 16px;
 }
 
+.package-group + .package-group {
+  margin-top: 56px;
+}
+
+.package-group-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 10px 36px;
+  margin-bottom: 18px;
+  padding-bottom: 16px;
+  border-bottom: 1px solid var(--line-1);
+}
+
+.package-group-head h3 {
+  margin-top: 6px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  color: var(--text-0);
+}
+
+.package-group-head > p {
+  max-width: 46ch;
+  font-size: 0.93rem;
+  color: var(--text-2);
+}
+
+.package-group-head .mono {
+  color: var(--accent-text);
+}
+
 .package {
   position: relative;
   display: flex;
@@ -1352,6 +1384,7 @@ body.nav-open .site-nav {
   font-weight: 400;
   letter-spacing: 0.06em;
   color: var(--text-3);
+  white-space: nowrap;
 }
 
 .check-list {
@@ -1420,6 +1453,21 @@ body.nav-open .site-nav {
 @media (min-width: 920px) {
   .package-row-three {
     grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .package-row-four {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 1240px) {
+  .package-row-four {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+
+  .package-row-four .package-price {
+    font-size: 1.6rem;
+    white-space: nowrap;
   }
 }
 
