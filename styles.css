@@ -888,6 +888,12 @@ body.nav-open .site-nav {
   text-transform: uppercase;
 }
 
+.severity.is-sample {
+  background: rgba(124, 58, 237, 0.16);
+  border-color: var(--line-violet);
+  color: var(--accent-text);
+}
+
 .finding-scope {
   font-family: var(--font-mono);
   font-size: 0.72rem;
