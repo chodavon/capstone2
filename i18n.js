@@ -238,6 +238,7 @@
       "Progress report": "របាយការណ៍វឌ្ឍនភាព",
       "Everything in Lite": "អ្វីៗទាំងអស់ក្នុង Lite",
       "One online session every quarter": "វគ្គអនឡាញមួយ រាល់ត្រីមាស",
+      "Free retraining for anyone who fails": "ការបណ្តុះបណ្តាលឡើងវិញឥតគិតថ្លៃ សម្រាប់អ្នកដែលមិនជាប់",
       "Everything in Team": "អ្វីៗទាំងអស់ក្នុង Team",
       "Phishing simulation every six months": "ការក្លែងធ្វើការឆបោក រាល់ប្រាំមួយខែ",
       "One on-site or online refresher each year": "វគ្គរំលឹកនៅនឹងកន្លែង ឬតាមអនឡាញ មួយដងក្នុងមួយឆ្នាំ",
