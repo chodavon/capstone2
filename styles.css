@@ -1587,31 +1587,65 @@ body.nav-open .site-nav {
   gap: 20px;
 }
 
-.agenda-card {
+.session-plans {
+  display: grid;
+  gap: 16px;
+}
+
+.session-card {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
   padding: 28px;
   border: 1px solid var(--line-1);
   border-radius: var(--radius-lg);
   background: var(--surface);
+  transition: border-color 0.3s, box-shadow 0.3s;
 }
 
-.agenda-head {
+.session-card:hover {
+  border-color: var(--line-violet);
+  box-shadow: 0 24px 60px -34px rgba(124, 58, 237, 0.55);
+}
+
+.session-card-featured {
+  border-color: var(--line-violet);
+  background: linear-gradient(180deg, rgba(124, 58, 237, 0.12), var(--surface) 55%);
+  box-shadow: 0 24px 70px -34px rgba(124, 58, 237, 0.6);
+}
+
+.session-head {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
   gap: 16px;
-  margin-bottom: 12px;
 }
 
-.agenda-head .mono {
+.session-head .mono {
   color: var(--accent-text);
 }
 
-.agenda-head h3 {
+.session-head h3 {
   margin-top: 6px;
+  font-size: 1.35rem;
   color: var(--text-0);
 }
 
-.agenda-size {
+.session-badge {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 3px 10px;
+  border-radius: 100px;
+  background: var(--violet-500);
+  color: #fff;
+  font-family: var(--font-mono);
+  font-size: 0.62rem;
+  font-weight: 500;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.session-size {
   padding: 6px 12px;
   border: 1px solid rgba(16, 185, 129, 0.4);
   border-radius: 100px;
@@ -1621,6 +1655,11 @@ body.nav-open .site-nav {
   font-size: 0.68rem;
   letter-spacing: 0.06em;
   white-space: nowrap;
+}
+
+.session-for {
+  font-size: 0.93rem;
+  color: var(--text-2);
 }
 
 .agenda {
