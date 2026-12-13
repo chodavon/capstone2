@@ -18,7 +18,7 @@
   /* Whole-element HTML for elements with inline markup. */
   var htmlDict = {
     km: {
-      "hero.title": 'បង្រៀនក្រុមរបស់អ្នកឱ្យ <span class="marker">ស្គាល់</span> ការឆបោក។',
+      "hero.title": 'ការបណ្តុះបណ្តាលសន្តិសុខ <span class="marker">ដែលជាប់</span> ក្នុងចិត្ត។',
 
       "news.1":
         '<header class="briefing-head"><div class="briefing-kicker"><span class="briefing-stamp">ករណី 01</span><span class="briefing-cat">ការកាន់កាប់គណនី</span><time datetime="2026-11-12">១២ វិច្ឆិកា ២០២៦</time></div><h3>កុំព្យូទ័រមិនចាក់សោ ដែលបានបង្ហូរសេសសិន Telegram</h3><p class="briefing-lede">ការដើរចេញពីតុតែប្រាំនាទីគឺគ្រប់គ្រាន់ហើយ។ ម៉ាស៊ីនមិនចាក់សោ Telegram Desktop បានចូលរួចហើយ ហើយឯកសារសេសសិននៅលើដ្រាយបានធ្វើអ្វីដែលនៅសល់។</p><ul class="briefing-meta"><li>អាន ៤ នាទី</li><li>សេណារីយ៉ូប្រឌិត</li><li>សេចក្តីសង្ខេបការពារ</li></ul></header><div class="briefing-body"><p>បុគ្គលិកម្នាក់បានចេញទៅខាងក្រៅ “ប៉ុន្មាននាទី” ហើយទុកកុំព្យូទ័រមិនចាក់សោ។ Telegram Desktop បើក ហើយបានចូលរួចហើយ។ អ្នកវាយប្រហារនៅក្បែរនោះមិនត្រូវការពាក្យសម្ងាត់ទេ៖ ឯកសារសេសសិនដែលរក្សាទុកក្នុងម៉ាស៊ីនគឺគ្រប់គ្រាន់ ដើម្បីប្រើគណនីឡើងវិញពីកុំព្យូទ័រមួយផ្សេង ហើយបង្ហាញខ្លួនជាអ្នកប្រើដូចគ្នា។</p><p>ពីទីនោះ អ្នកវាយប្រហារបានអានការសន្ទនាឯកជន ហើយផ្ញើសារខ្លីមួយទៅមិត្តភក្តិថា៖ “អាចផ្ញើលុយមកខ្ញុំបន្តិចបានទេ? ខ្ញុំមានបញ្ហាបន្ទាន់។” ពេលបុគ្គលិកត្រឡប់មក គណនីបានបង្ហាញឧបករណ៍មួយដែលគាត់មិនស្គាល់។</p><p>មិត្តភក្តិស្ទើរតែបង់លុយ។ បុគ្គលិកនោះចំណាយពេលមួយម៉ោងបន្ទាប់ ដើម្បីពន្យល់ថាសារនោះមិនមែនមកពីគាត់។</p><div class="briefing-turn"><span class="mono">ចំណុចរបត់</span><p>“ខ្ញុំនឹងត្រឡប់មកវិញឆាប់ៗ។” អេក្រង់នៅតែមិនចាក់សោ ហើយសេសសិនលើដេសឃថបនៅតែសកម្ម។</p></div><h4>សញ្ញាគ្រោះថ្នាក់ដែលត្រូវស្គាល់</h4><ul class="point-list"><li>កុំព្យូទ័រមិនចាក់សោ ដែលមានកម្មវិធីលើដេសឃថបបានចូលរួចហើយ។</li><li>ឧបករណ៍ថ្មី ឬមិនស្គាល់ ក្នុងសេសសិនសកម្មរបស់គណនី។</li><li>អ្នកទំនាក់ទំនងទទួលសំណើលុយបន្ទាន់ ដែលមិនស្តាប់ទៅដូចអ្នក។</li><li>សារដែលជំរុញឱ្យប្រញាប់ និងសម្ងាត់។</li></ul><h4>អ្វីដែលត្រូវធ្វើ</h4><ol class="action-list"><li>ចាក់សោអេក្រង់រាល់ពេលចេញ៖ Windows, Win+L; macOS, Ctrl+Cmd+Q។</li><li>បើក Settings → Devices ក្នុង Telegram ហើយបញ្ចប់រាល់សេសសិនដែលអ្នកមិនស្គាល់។</li><li>បើកការផ្ទៀងផ្ទាត់ពីរជំហាន ដើម្បីកុំឱ្យសេសសិនដែលចម្លងទៅគ្រប់គ្រាន់តែឯង។</li><li>ប្រាប់ IT ហើយព្រមានអ្នកទំនាក់ទំនងពីឧបករណ៍ដែលអាចទុកចិត្ត។</li></ol><blockquote class="briefing-takeaway">សេសសិនដែលបើកចំហ គឺដូចជាសោបម្រុង។ ចាក់សោអេក្រង់ ហើយពិនិត្យឧបករណ៍របស់អ្នក។</blockquote></div><footer class="briefing-footer"><p>ករណីប្រឌិត · គ្មានព័ត៌មានអតិថិជន</p><a class="text-link" href="#contact" data-package="Awareness Starter">អនុវត្តករណីនេះជាមួយក្រុមរបស់អ្នក <svg class="icon" aria-hidden="true"><use href="#icon-arrow"></use></svg></a></footer>',
@@ -63,31 +63,29 @@
       /* ---------- Hero ---------- */
       "Security awareness training · Cambodia":
         "ការបណ្តុះបណ្តាលសន្តិសុខ · កម្ពុជា",
-      "Practical, no-blame awareness training your team will remember. We run a workshop, a safe phishing simulation, and a short quiz — then give managers a clear picture of where the team stands.":
-        "ការបណ្តុះបណ្តាលសន្តិសុខជាក់ស្តែង ដោយគ្មានការបន្ទោស ដែលក្រុមរបស់អ្នកនឹងចងចាំ។ យើងរៀបចំសិក្ខាសាលា ការក្លែងធ្វើការឆបោកប្រកបដោយសុវត្ថិភាព និងសំណួរតេស្តខ្លីៗ — បន្ទាប់មកផ្តល់ឱ្យអ្នកគ្រប់គ្រងនូវរូបភាពច្បាស់លាស់អំពីស្ថានភាពក្រុម។",
+      "Practical, no-blame awareness training your team will remember. We run a workshop built around your team's day, a short quiz, and a clear summary for managers.":
+        "ការបណ្តុះបណ្តាលសន្តិសុខជាក់ស្តែង ដោយគ្មានការបន្ទោស ដែលក្រុមរបស់អ្នកនឹងចងចាំ។ យើងរៀបចំសិក្ខាសាលាមួយដែលសមស្របនឹងការងារប្រចាំថ្ងៃរបស់ក្រុម សំណួរតេស្តខ្លីៗ និងសេចក្តីសង្ខេបច្បាស់លាស់សម្រាប់អ្នកគ្រប់គ្រង។",
       "See training packages": "មើលកញ្ចប់បណ្តុះបណ្តាល",
-      "Try the phishing example": "សាកល្បងឧទាហរណ៍ឆបោក",
+      "See the workshop agenda": "មើលកាលវិភាគសិក្ខាសាលា",
       "No-blame debrief": "ការពន្យល់ដោយគ្មានការបន្ទោស",
       "Khmer and English": "ខ្មែរ និងអង់គ្លេស",
-      "Safe, consented simulations": "ការក្លែងធ្វើប្រកបដោយសុវត្ថិភាព និងការយល់ព្រម",
       "Built for small businesses, hotels, schools, clinics, and NGOs.":
         "សម្រាប់អាជីវកម្មខ្នាតតូច សណ្ឋាគារ សាលារៀន គ្លីនិក និងអង្គការមិនមែនរដ្ឋាភិបាល។",
-      "Consent agreed before we send": "យល់ព្រមមុនពេលយើងផ្ញើ",
+      "Scope agreed in one call": "ព្រមព្រៀងក្នុងការហៅមួយ",
+      "Awareness workshop": "សិក្ខាសាលាយល់ដឹងសន្តិសុខ",
       "Sample": "គំរូ",
-      "TEAM / EMAIL": "ក្រុម / អ៊ីមែល",
-      "A fake invoice, worded like the real thing.": "វិក្កយបត្រក្លែងក្លាយ ដែលសរសេរដូចរបស់ពិត។",
-      "It asked to change bank details that same day. Two people called the supplier first. One paid the fake account.":
-        "វាសុំប្តូរព័ត៌មានធនាគារនៅថ្ងៃនោះ។ មនុស្សពីរនាក់បានទូរស័ព្ទទៅអ្នកផ្គត់ផ្គង់មុន។ ម្នាក់បានបង់ប្រាក់ទៅគណនីក្លែងក្លាយ។",
+      "TEAM / TRAINING": "ក្រុម / បណ្តុះបណ្តាល",
+      "Three hours, built around your team.": "បីម៉ោង រៀបចំជុំវិញក្រុមរបស់អ្នក។",
+      "We start with the situations your team meets every day, then practise what to do. Everyone leaves with a one-page checklist they can use.":
+        "យើងចាប់ផ្តើមពីស្ថានភាពដែលក្រុមរបស់អ្នកជួបប្រចាំថ្ងៃ បន្ទាប់មកអនុវត្តអ្វីដែលត្រូវធ្វើ។ អ្នកចូលរួមម្នាក់ៗទទួលបានបញ្ជីត្រួតពិនិត្យមួយទំព័រ ដែលអាចប្រើបាន។",
       "Risk": "ហានិភ័យ",
       "Fix": "ដំណោះស្រាយ",
-      "Click rate": "អត្រាចុច",
-      "2 of 10": "២ ក្នុង ១០",
-      "Debrief": "ការពន្យល់",
-      "We show the red flags, walk through what to do, then run the simulation again. No names are shared.":
-        "យើងបង្ហាញសញ្ញាគ្រោះថ្នាក់ ពន្យល់ពីអ្វីដែលត្រូវធ្វើ បន្ទាប់មកធ្វើការក្លែងធ្វើម្តងទៀត។ គ្មានការបង្ហាញឈ្មោះទេ។",
-      "Quarterly simulation": "ការក្លែងធ្វើប្រចាំត្រីមាស",
+      "Quiz score": "ពិន្ទុសំណួរតេស្ត",
+      "8 of 10": "៨ ក្នុង ១០",
+      "You get a short report: what was covered, where people hesitated, and what to reinforce next.":
+        "អ្នកទទួលបានរបាយការណ៍ខ្លី៖ អ្វីដែលបានគ្របដណ្តប់ កន្លែងដែលមនុស្សស្ទាក់ស្ទើរ និងអ្វីដែលត្រូវបន្ថែមបន្ទាប់។",
       "Plain-language report": "របាយការណ៍ភាសាសាមញ្ញ",
-      "No names shared": "គ្មានការបង្ហាញឈ្មោះ",
+      "One-page checklist": "បញ្ជីត្រួតពិនិត្យមួយទំព័រ",
       "Sample only. No client details are shown.": "គំរូតែប៉ុណ្ណោះ។ មិនបង្ហាញព័ត៌មានអតិថិជនទេ។",
 
       /* ---------- Trust strip ---------- */
