@@ -223,7 +223,7 @@
       "Ask about the awareness programme": "សួរអំពីកម្មវិធីសន្តិសុខ",
       "Ask about Complete Check": "សួរអំពី Complete Check",
       "Ask about the monthly plan": "សួរអំពីគម្រោងប្រចាំខែ",
-      "USD / month": "ដុល្លារ / ខែ",
+      "USD / person": "ដុល្លារ / នាក់",
       "Need a mix?": "ត្រូវការបញ្ចូលគ្នា?",
       "Tell us what you are protecting and we will build a small scope around it.":
         "ប្រាប់យើងពីអ្វីដែលអ្នកកំពុងការពារ ហើយយើងនឹងបង្កើតវិសាលភាពតូចមួយជុំវិញវា។",

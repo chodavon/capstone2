@@ -344,25 +344,25 @@
     },
     awarenessLite: {
       title: "Awareness Lite",
-      price: "$25 USD / month",
+      price: "$25 USD / person",
       copy: "A monthly plan for up to 10 users: a short video library, a monthly quiz, and a plain progress report.",
       packageName: "Awareness Lite"
     },
     awarenessTeam: {
       title: "Awareness Team",
-      price: "$60 USD / month",
+      price: "$60 USD / person",
       copy: "Everything in Lite, plus one online session every quarter so the habit keeps going.",
       packageName: "Awareness Team"
     },
     awarenessBusiness: {
       title: "Awareness Business",
-      price: "$120 USD / month",
+      price: "$120 USD / person",
       copy: "Everything in Team, plus a phishing simulation twice a year and an annual refresher.",
       packageName: "Awareness Business"
     },
     partner: {
       title: "Security Partner",
-      price: "$250–$500 USD / month",
+      price: "$250–$500 USD / person",
       copy: "We will review your current setup and propose a small monthly scope: scans, policy help, and a few hours of advice.",
       packageName: "Security Partner"
     }
